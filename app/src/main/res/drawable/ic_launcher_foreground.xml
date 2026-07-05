@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:aapt="http://schemas.android.com/aapt"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+
+    <!-- Notepad body shadow -->
+    <path
+        android:fillColor="#30000000"
+        android:pathData="M 32,27 L 62,27 L 80,45 L 80,87 C 80,90 77,93 74,93 L 38,93 C 35,93 32,90 32,87 Z" />
+
+    <!-- Notepad Body -->
+    <path
+        android:pathData="M 30,24 L 62,24 L 78,40 L 78,84 C 78,87 75,90 72,90 L 36,90 C 33,90 30,87 30,84 Z">
+        <aapt:attr name="android:fillColor">
+            <gradient
+                android:startX="30"
+                android:startY="24"
+                android:endX="78"
+                android:endY="90"
+                android:type="linear">
+                <item android:color="#FBBF24" android:offset="0.0" />
+                <item android:color="#D97706" android:offset="1.0" />
+            </gradient>
+        </aapt:attr>
+    </path>
+
+    <!-- Folded Corner -->
+    <path
+        android:fillColor="#FCD34D"
+        android:pathData="M 62,24 L 62,40 L 78,40 Z" />
+    <path
+        android:fillColor="#B45309"
+        android:pathData="M 62,40 L 78,40 L 62,24 Z" />
+
+    <!-- Notepad lines -->
+    <path
+        android:strokeColor="#FFFFFF"
+        android:strokeWidth="3.5"
+        android:strokeLineCap="round"
+        android:pathData="M 40,52 L 68,52" />
+    <path
+        android:strokeColor="#FFFFFF"
+        android:strokeWidth="3.5"
+        android:strokeLineCap="round"
+        android:pathData="M 40,64 L 68,64" />
+    <path
+        android:strokeColor="#FFFFFF"
+        android:strokeWidth="3.5"
+        android:strokeLineCap="round"
+        android:pathData="M 40,76 L 56,76" />
+
+    <!-- Sparkle star at the top-right -->
+    <path
+        android:fillColor="#FFF"
+        android:pathData="M 80,14 L 82.5,19.5 L 88,22 L 82.5,24.5 L 80,30 L 77.5,24.5 L 72,22 L 77.5,19.5 Z" />
+</vector>

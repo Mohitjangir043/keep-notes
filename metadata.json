@@ -1,0 +1,6 @@
+{
+  "name": "Keep Notes",
+  "description": "An offline-first, modern and premium Material 3 notes application with rich categorization, instant search, dynamic animations, and local Room persistence.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
